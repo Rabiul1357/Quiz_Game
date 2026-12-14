@@ -1,0 +1,43 @@
+{
+  "chapterTitle": "Spring Boot Essentials",
+  "subject": "Java Backend",
+  "description": "Auto-configuration, annotations, Spring Data JPA, and REST controllers",
+  "questions": [
+    {
+      "question": "Which annotation marks the main entry class of a Spring Boot application?",
+      "options": {
+        "A": "@SpringApplication",
+        "B": "@SpringBootApplication",
+        "C": "@EnableSpringBoot",
+        "D": "@BootConfiguration"
+      },
+      "correctOption": "B",
+      "explanation": "@SpringBootApplication combines @Configuration, @EnableAutoConfiguration, and @ComponentScan.",
+      "difficulty": "EASY"
+    },
+    {
+      "question": "Which Spring Data interface provides built-in CRUD and pagination methods for JPA entities?",
+      "options": {
+        "A": "JdbcTemplate",
+        "B": "EntityManager",
+        "C": "JpaRepository",
+        "D": "RowMapper"
+      },
+      "correctOption": "C",
+      "explanation": "JpaRepository extends ListCrudRepository and ListPagingAndSortingRepository for JPA persistence.",
+      "difficulty": "MEDIUM"
+    },
+    {
+      "question": "Which HTTP status code is typically returned when a REST endpoint successfully creates a new resource?",
+      "options": {
+        "A": "200 OK",
+        "B": "201 Created",
+        "C": "204 No Content",
+        "D": "400 Bad Request"
+      },
+      "correctOption": "B",
+      "explanation": "201 Created indicates that the request succeeded and led to the creation of a resource.",
+      "difficulty": "EASY"
+    }
+  ]
+}

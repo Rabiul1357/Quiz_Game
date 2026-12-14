@@ -1,0 +1,21 @@
+# Dependencies & Build Outputs
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# Local embedded SQL database files
+backend/data/
+*.mv.db
+*.trace.db
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
